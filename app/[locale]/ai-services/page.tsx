@@ -56,7 +56,14 @@ const engage = [
   { key: 'advisory', Icon: Users, level: 3 },
 ] as const;
 
-const industries = ['agriculture', 'community', 'enterprise'] as const;
+const industries = [
+  'agriculture',
+  'community',
+  'enterprise',
+  'financial',
+  'healthcare',
+  'public',
+] as const;
 type IndKey = (typeof industries)[number];
 
 const engineering = [
@@ -271,6 +278,64 @@ function IndustryArt({ k }: { k: IndKey }) {
         <path d="M215 130c0-13 8-21 19-21s19 8 19 21z" fill={BROWN} />
         <circle cx="262" cy="108" r="8" fill={GOLD} />
         <path d="M249 130c0-10 6-16 13-16s13 6 13 16z" fill={GOLD} />
+      </svg>
+    );
+  }
+
+  if (k === 'financial') {
+    return (
+      <svg {...common} preserveAspectRatio="xMidYMid slice">
+        {bg}
+        {ground}
+        <path d="M104 72l56-34 56 34z" fill="#fff" stroke={OLIVE} strokeWidth="2.5" strokeLinejoin="round" />
+        <rect x="112" y="78" width="96" height="7" fill={OLIVE} />
+        {[120, 144, 168, 192].map((x) => (
+          <rect key={x} x={x} y="88" width="10" height="34" rx="2" fill={OLIVE} opacity="0.75" />
+        ))}
+        <rect x="106" y="122" width="108" height="8" rx="2" fill={OLIVE} />
+        <rect x="64" y="108" width="12" height="22" rx="3" fill={OLIVE} opacity="0.35" />
+        <rect x="82" y="94" width="12" height="36" rx="3" fill={GOLD} />
+        <ellipse cx="248" cy="122" rx="20" ry="6" fill={GOLD} />
+        <ellipse cx="248" cy="113" rx="20" ry="6" fill={BROWN} />
+        <ellipse cx="248" cy="104" rx="20" ry="6" fill={GOLD} />
+        <ellipse cx="248" cy="95" rx="20" ry="6" fill={BROWN} />
+      </svg>
+    );
+  }
+
+  if (k === 'healthcare') {
+    return (
+      <svg {...common} preserveAspectRatio="xMidYMid slice">
+        {bg}
+        {ground}
+        <rect x="118" y="56" width="84" height="74" rx="6" fill="#fff" stroke={OLIVE} strokeWidth="2.5" />
+        <rect x="146" y="68" width="28" height="9" rx="2" fill={GOLD} />
+        <rect x="155.5" y="58.5" width="9" height="28" rx="2" fill={GOLD} />
+        <rect x="150" y="104" width="20" height="26" rx="3" fill={OLIVE} opacity="0.75" />
+        <circle cx="86" cy="96" r="12" fill={OLIVE} />
+        <path d="M66 130c0-14 9-22 20-22s20 8 20 22z" fill={OLIVE} />
+        <rect x="226" y="84" width="52" height="38" rx="7" fill="#fff" stroke={OLIVE} strokeWidth="2" />
+        <path d="M234 104h9l5-12 8 22 5-10h9" fill="none" stroke={GOLD} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    );
+  }
+
+  if (k === 'public') {
+    return (
+      <svg {...common} preserveAspectRatio="xMidYMid slice">
+        {bg}
+        {ground}
+        <path d="M128 98c0-18 14-30 32-30s32 12 32 30z" fill="#fff" stroke={OLIVE} strokeWidth="2.5" strokeLinejoin="round" />
+        <path d="M160 68V44" stroke={OLIVE} strokeWidth="2.5" strokeLinecap="round" />
+        <path d="M160 44h18l-6 6 6 6h-18z" fill={GOLD} />
+        <rect x="112" y="98" width="96" height="32" rx="3" fill="#fff" stroke={OLIVE} strokeWidth="2.5" />
+        {[126, 146, 166, 186].map((x) => (
+          <rect key={x} x={x} y="106" width="8" height="24" rx="2" fill={OLIVE} opacity="0.75" />
+        ))}
+        <circle cx="84" cy="100" r="11" fill={BROWN} />
+        <path d="M66 130c0-13 8-21 18-21s18 8 18 21z" fill={BROWN} />
+        <circle cx="244" cy="100" r="11" fill={OLIVE} />
+        <path d="M226 130c0-13 8-21 18-21s18 8 18 21z" fill={OLIVE} />
       </svg>
     );
   }

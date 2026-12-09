@@ -686,6 +686,18 @@
         "enterprise": {
           "title": "Operações corporativas",
           "description": "Exemplos ilustrativos incluem sinalizar imagens de inspeção para revisão, agilizar fluxos de documentos e definir métricas compartilhadas de relatórios."
+        },
+                "financial": {
+          "title": "Serviços financeiros",
+          "description": "Exemplos ilustrativos incluem resumir documentos de políticas e normas para revisão, sinalizar transações incomuns para acompanhamento por analistas e preparar relatórios gerenciais consistentes."
+        },
+        "healthcare": {
+          "title": "Saúde",
+          "description": "Exemplos ilustrativos incluem ajudar a equipe a encontrar orientações administrativas aprovadas, encaminhar solicitações de agendamento e triagem para revisão e preparar relatórios operacionais agregados."
+        },
+        "public": {
+          "title": "Setor público",
+          "description": "Exemplos ilustrativos incluem ajudar a equipe a pesquisar políticas aprovadas, encaminhar solicitações de serviço para revisão e preparar relatórios agregados para órgãos de controle."
         }
       },
       "skysightLink": "Conheça o SkySight",
