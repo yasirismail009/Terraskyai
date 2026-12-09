@@ -94,6 +94,18 @@
         "enterprise": {
           "title": "Enterprise operations",
           "description": "Illustrative use cases include flagging inspection images for review, streamlining document workflows and defining shared reporting measures."
+        },
+                "financial": {
+          "title": "Financial services",
+          "description": "Illustrative use cases include summarizing policy and regulatory documents for review, flagging unusual transactions for analyst follow-up and preparing consistent management reports."
+        },
+        "healthcare": {
+          "title": "Healthcare",
+          "description": "Illustrative use cases include helping staff find approved administrative guidance, routing scheduling and intake requests for review and preparing aggregate operational reports."
+        },
+        "public": {
+          "title": "Public sector",
+          "description": "Illustrative use cases include helping staff search approved policies, routing service requests for review and preparing aggregate reports for oversight bodies."
         }
       },
       "skysightLink": "Explore SkySight",
