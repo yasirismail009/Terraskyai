@@ -57,12 +57,12 @@ const engage = [
 ] as const;
 
 const industries = [
-  'agriculture',
   'community',
   'enterprise',
   'financial',
   'healthcare',
   'public',
+  'agriculture',
 ] as const;
 type IndKey = (typeof industries)[number];
 
